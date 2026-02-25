@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="CleanArchProject.Api/CleanArchProject.Api.csproj" />
+  <Project Path="CleanArchProject.Application/CleanArchProject.Application.csproj" />
+  <Project Path="CleanArchProject.Domain/CleanArchProject.Domain.csproj" />
+  <Project Path="CleanArchProject.Infrastructure/CleanArchProject.Infrastructure.csproj" />
+  <Project Path="CleanArchProject.UnitTests/CleanArchProject.UnitTests.csproj" />
+</Solution>
